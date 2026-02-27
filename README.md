@@ -1,0 +1,1 @@
+This is a Scientific Calculator created using TypeScript.
